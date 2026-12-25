@@ -24,7 +24,7 @@ contact_stress,RandomForest,Medium,0.525,0.552,0.538,58
 contact_stress,RandomForest,High,0.638,0.661,0.649,56
 contact_stress,RandomForest,macro avg,0.599,0.6,0.599,182
 contact_stress,RandomForest,weighted avg,0.601,0.599,0.599,182
-posture,HistGBM,Medium,0.929,0.897,0.912,29
-posture,HistGBM,High,0.981,0.987,0.984,153
-posture,HistGBM,macro avg,0.955,0.942,0.948,182
-posture,HistGBM,weighted avg,0.972,0.973,0.972,182
+posture,HistGBM,Medium,0.889,0.828,0.857,29
+posture,HistGBM,High,0.968,0.98,0.974,153
+posture,HistGBM,macro avg,0.928,0.904,0.916,182
+posture,HistGBM,weighted avg,0.955,0.956,0.955,182

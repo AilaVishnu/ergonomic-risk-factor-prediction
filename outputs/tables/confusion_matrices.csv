@@ -44,7 +44,7 @@ contact_stress,RandomForest,Medium,High,10
 contact_stress,RandomForest,High,Low,7
 contact_stress,RandomForest,High,Medium,12
 contact_stress,RandomForest,High,High,37
-posture,HistGBM,Medium,Medium,26
-posture,HistGBM,Medium,High,3
-posture,HistGBM,High,Medium,2
-posture,HistGBM,High,High,151
+posture,HistGBM,Medium,Medium,24
+posture,HistGBM,Medium,High,5
+posture,HistGBM,High,Medium,3
+posture,HistGBM,High,High,150

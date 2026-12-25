@@ -4,4 +4,4 @@ repetition,RandomForest,0.615,0.571,0.385,outputs\models\best_repetition.pkl
 duration,RandomForest,0.61,0.58,0.314,outputs\models\best_duration.pkl
 vibration,ExtraTrees,0.576,0.573,0.424,outputs\models\best_vibration.pkl
 contact_stress,RandomForest,0.599,0.589,0.401,outputs\models\best_contact_stress.pkl
-posture,HistGBM,0.972,0.949,0.028,outputs\models\best_posture.pkl
+posture,HistGBM,0.956,0.916,0.044,outputs\models\best_posture.pkl
